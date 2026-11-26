@@ -1,45 +1,597 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Estúdio Santa Gana - Cenografia Artesanal de Luxo | São Paulo</title>
-    <meta name="description" content="Estúdio Santa Gana: ateliê especializado em cenografia artesanal de alto padrão para festas de luxo, casamentos, vitrines e ativações de marca. Cenografia poética feita à mão." />
-    <meta name="keywords" content="cenografia artesanal, decoração de luxo, festas infantis, casamentos, vitrines, ativações de marca, arte em papel, esculturas decorativas, visual merchandising" />
-    <meta name="author" content="Estúdio Santa Gana" />
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://santagana.com.br/" />
-    <meta property="og:title" content="Estúdio Santa Gana - Cenografia Artesanal de Luxo" />
-    <meta property="og:description" content="Ateliê de criação artística especializado em peças cenográficas artesanais de alto padrão. Cenografia poética feita à mão." />
-    <meta property="og:image" content="https://santagana.com.br/lovable-uploads/fb3aaef9-3f29-40fe-b15f-44fa2bb267c4.png" />
-    
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:url" content="https://santagana.com.br/" />
-    <meta name="twitter:title" content="Estúdio Santa Gana - Cenografia Artesanal de Luxo" />
-    <meta name="twitter:description" content="Ateliê de criação artística especializado em peças cenográficas artesanais de alto padrão. Cenografia poética feita à mão." />
-    <meta name="twitter:image" content="https://santagana.com.br/lovable-uploads/fb3aaef9-3f29-40fe-b15f-44fa2bb267c4.png" />
-    
-    <!-- Favicon -->
-    <link rel="icon" href="/lovable-uploads/fb3aaef9-3f29-40fe-b15f-44fa2bb267c4.png" type="image/png">
-    
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estúdio Santa Gana - Cenografia Artesanal de Luxo | São Paulo</title>
+  <meta name="description" content="Estúdio Santa Gana: ateliê especializado em cenografia artesanal de alto padrão para festas de luxo, casamentos, vitrines e ativações de marca. Cenografia poética feita à mão.">
+  <meta name="keywords" content="cenografia artesanal, decoração de luxo, festas infantis, casamentos, vitrines, ativações de marca, arte em papel, esculturas decorativas, visual merchandising">
+  <meta name="author" content="Estúdio Santa Gana">
+  <link rel="canonical" href="https://santagana.com.br/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://santagana.com.br/">
+  <meta property="og:site_name" content="Estúdio Santa Gana">
+  <meta property="og:title" content="Estúdio Santa Gana - Cenografia Artesanal de Luxo">
+  <meta property="og:description" content="Ateliê de criação artística especializado em peças cenográficas artesanais de alto padrão. Cenografia poética feita à mão.">
+  <meta property="og:image" content="https://santagana.com.br/images/logo.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://santagana.com.br/">
+  <meta name="twitter:title" content="Estúdio Santa Gana - Cenografia Artesanal de Luxo">
+  <meta name="twitter:description" content="Ateliê de criação artística especializado em peças cenográficas artesanais de alto padrão. Cenografia poética feita à mão.">
+  <meta name="twitter:image" content="https://santagana.com.br/images/logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/logo.png" type="image/png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css?v=1">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Estúdio Santa Gana",
+    "description": "Ateliê de criação artística especializado em peças cenográficas artesanais de alto padrão para festas de luxo, casamentos, vitrines e ativações de marca.",
+    "url": "https://santagana.com.br/",
+    "image": "https://santagana.com.br/images/logo.png",
+    "logo": "https://santagana.com.br/images/logo.png",
+    "telephone": "+55-11-95068-7951",
+    "email": "contatosgpaper@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Pref. Hirant Sanazar, 274 - 1º andar",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": -23.550336, "longitude": -46.7770974 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00" }
+    ],
+    "sameAs": ["https://instagram.com/estudiosantagana"]
+  }
+  </script>
   <script async src="https://montesite.com.br/analytics.js" data-id="G-2E50K5ZLVV"></script>
 </head>
+<body>
 
-  <body>
-    <div id="root"></div>
-    
-    <!-- Rodapé MonteSite - Atualização Automática -->
-    <div id="montesite-footer-badge"></div>
-    <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
-    
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+  <!-- ============ NAVEGAÇÃO ============ -->
+  <nav class="nav" id="nav">
+    <div class="container nav-container">
+      <div class="nav-bar">
+        <a href="#inicio" class="nav-logo" aria-label="Ir para o início">
+          <img src="images/logo.png" alt="Estúdio Santa Gana - Cenografia Artesanal" class="hover-scale" width="820" height="247">
+        </a>
+
+        <div class="nav-desktop">
+          <a href="#inicio" class="nav-link story-link">Início</a>
+          <a href="#sobre" class="nav-link story-link">Sobre</a>
+          <a href="#servicos" class="nav-link story-link">Serviços</a>
+          <a href="#localizacao" class="nav-link story-link">Localização</a>
+          <a href="#contato" class="nav-link story-link">Contato</a>
+        </div>
+
+        <div class="nav-toggle-wrap">
+          <button type="button" class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navMobile">
+            <svg class="ic-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            <svg class="ic-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="nav-mobile" id="navMobile" hidden>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#localizacao">Localização</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="inicio" class="hero">
+      <div class="container hero-container">
+        <div class="hero-inner animate-fade-in">
+          <div class="hero-top">
+            <div class="hero-brand">
+              <!-- Logo Principal -->
+              <div class="hero-logo">
+                <img src="images/logo-hero.png" alt="Estúdio Santa Gana" class="hover-scale" width="1572" height="480">
+              </div>
+
+              <!-- Título Principal -->
+              <h1 class="hero-title">
+                Cenografia Poética
+                <span>Feita à Mão</span>
+              </h1>
+            </div>
+
+            <!-- Selo Em Construção -->
+            <img src="images/selo-em-construcao.svg" alt="Em construção" width="300" class="hero-seal">
+          </div>
+
+          <!-- Subtítulo -->
+          <p class="hero-subtitle">
+            Ateliê de criação artística especializado em peças cenográficas artesanais de alto padrão para festas de luxo, casamentos, vitrines e ativações de marca.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="hero-ctas">
+            <a href="#servicos" class="btn btn-primary hover-scale">Nossos Serviços</a>
+            <a href="#contato" class="btn btn-outline hover-scale">Entre em Contato</a>
+          </div>
+
+          <!-- Scroll Indicator -->
+          <a href="#sobre" class="hero-scroll" aria-label="Rolar para baixo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Background Decorative Elements -->
+      <div class="hero-deco" aria-hidden="true">
+        <div class="hero-blob hero-blob--1"></div>
+        <div class="hero-blob hero-blob--2"></div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section id="sobre" class="section section--ivory">
+      <div class="container">
+        <div class="wrap">
+          <div class="section-header animate-fade-in">
+            <h2>Sobre o Estúdio</h2>
+            <div class="section-divider"></div>
+            <p>O Estúdio Santa Gana é um ateliê de criação artística especializado em peças cenográficas artesanais de alto padrão, com foco em festas de luxo, casamentos, vitrines e ativações de marca.</p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text animate-fade-in">
+              <h3>Arte que Transforma Espaços</h3>
+              <p class="about-p1">Com um olhar arquitetônico e refinado, transformamos papel, tecido e outros materiais em esculturas e elementos decorativos que encantam pelo acabamento, criatividade e beleza.</p>
+              <p class="about-p2">Atendemos decoradores, agências e marcas que buscam excelência estética e soluções personalizadas para experiências visuais marcantes.</p>
+
+              <div class="differentials">
+                <h4>Nossos Diferenciais:</h4>
+                <div class="differential"><span class="dot"></span><p>Execução impecável com acabamento de alto padrão</p></div>
+                <div class="differential"><span class="dot"></span><p>Linguagem visual refinada e contemporânea</p></div>
+                <div class="differential"><span class="dot"></span><p>Versatilidade técnica em diversos materiais</p></div>
+                <div class="differential"><span class="dot"></span><p>Produção sob medida para cada cliente</p></div>
+              </div>
+            </div>
+
+            <div class="about-mission-wrap animate-slide-in-right">
+              <div class="about-mission">
+                <div class="about-mission-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+                </div>
+                <h4>Missão do Estúdio</h4>
+                <p>"Criar experiências visuais únicas através da arte cenográfica, transformando ideias em realidade com técnica, sensibilidade e paixão pelo que fazemos."</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="values-grid">
+            <div class="value animate-fade-in" style="animation-delay:0s">
+              <div class="icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg>
+              </div>
+              <h3>Excelência</h3>
+              <p>Buscamos a perfeição em cada detalhe, garantindo qualidade superior em todas as criações.</p>
+            </div>
+            <div class="value animate-fade-in" style="animation-delay:.1s">
+              <div class="icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+              </div>
+              <h3>Criatividade</h3>
+              <p>Inovação constante e soluções artísticas únicas para cada projeto especial.</p>
+            </div>
+            <div class="value animate-fade-in" style="animation-delay:.2s">
+              <div class="icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </div>
+              <h3>Sensibilidade Estética</h3>
+              <p>Olhar refinado e cuidadoso para criar experiências visuais marcantes.</p>
+            </div>
+            <div class="value animate-fade-in" style="animation-delay:.3s">
+              <div class="icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg>
+              </div>
+              <h3>Precisão Artesanal</h3>
+              <p>Técnica apurada e atenção aos mínimos detalhes em cada peça criada.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section id="servicos" class="section section--gradient">
+      <div class="container">
+        <div class="wrap">
+          <div class="section-header animate-fade-in">
+            <h2>Nossos Serviços</h2>
+            <div class="section-divider"></div>
+            <p>Criamos experiências visuais únicas através da arte cenográfica artesanal, transformando seus sonhos em realidade com técnica e sensibilidade.</p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card animate-fade-in" style="animation-delay:0s">
+              <div class="icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </div>
+              <h3>Casamentos de Luxo</h3>
+              <p>Cenografia artesanal para o dia mais especial, com flores e esculturas únicas que criam ambientes românticos e sofisticados.</p>
+              <ul>
+                <li><span class="dot"></span><span>Decoração cerimonial</span></li>
+                <li><span class="dot"></span><span>Arranjos florais artesanais</span></li>
+                <li><span class="dot"></span><span>Esculturas personalizadas</span></li>
+                <li><span class="dot"></span><span>Ambientação completa</span></li>
+              </ul>
+            </article>
+
+            <article class="service-card animate-fade-in" style="animation-delay:.1s">
+              <div class="icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg>
+              </div>
+              <h3>Festas Infantis</h3>
+              <p>Criações lúdicas e encantadoras que transformam celebrações em verdadeiros contos de fadas artesanais.</p>
+              <ul>
+                <li><span class="dot"></span><span>Cenários temáticos</span></li>
+                <li><span class="dot"></span><span>Personagens em papel</span></li>
+                <li><span class="dot"></span><span>Decoração interativa</span></li>
+                <li><span class="dot"></span><span>Elementos sensoriais</span></li>
+              </ul>
+            </article>
+
+            <article class="service-card animate-fade-in" style="animation-delay:.2s">
+              <div class="icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg>
+              </div>
+              <h3>Vitrines &amp; Visual Merchandising</h3>
+              <p>Soluções criativas para vitrines e espaços comerciais que atraem olhares e encantam clientes.</p>
+              <ul>
+                <li><span class="dot"></span><span>Design de vitrine</span></li>
+                <li><span class="dot"></span><span>Elementos tridimensionais</span></li>
+                <li><span class="dot"></span><span>Materiais sustentáveis</span></li>
+                <li><span class="dot"></span><span>Conceito exclusivo</span></li>
+              </ul>
+            </article>
+
+            <article class="service-card animate-fade-in" style="animation-delay:.3s">
+              <div class="icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+              </div>
+              <h3>Ativações de Marca</h3>
+              <p>Experiências imersivas e memoráveis para marcas que desejam se conectar de forma única com seu público.</p>
+              <ul>
+                <li><span class="dot"></span><span>Conceito criativo</span></li>
+                <li><span class="dot"></span><span>Execução técnica</span></li>
+                <li><span class="dot"></span><span>Materiais premium</span></li>
+                <li><span class="dot"></span><span>Resultado impactante</span></li>
+              </ul>
+            </article>
+
+            <article class="service-card animate-fade-in" style="animation-delay:.4s">
+              <div class="icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg>
+              </div>
+              <h3>Esculturas Artísticas</h3>
+              <p>Peças únicas em papel, tecido e materiais diversos, criadas especialmente para cada projeto.</p>
+              <ul>
+                <li><span class="dot"></span><span>Design exclusivo</span></li>
+                <li><span class="dot"></span><span>Técnicas artesanais</span></li>
+                <li><span class="dot"></span><span>Materiais nobres</span></li>
+                <li><span class="dot"></span><span>Acabamento impecável</span></li>
+              </ul>
+            </article>
+
+            <article class="service-card animate-fade-in" style="animation-delay:.5s">
+              <div class="icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+              </div>
+              <h3>Cenografia para Fotografia</h3>
+              <p>Cenários e backdrops artisticamente elaborados para sessões fotográficas profissionais.</p>
+              <ul>
+                <li><span class="dot"></span><span>Fundos artísticos</span></li>
+                <li><span class="dot"></span><span>Elementos decorativos</span></li>
+                <li><span class="dot"></span><span>Iluminação planejada</span></li>
+                <li><span class="dot"></span><span>Versatilidade visual</span></li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="services-cta animate-fade-in">
+            <h3>Pronto para Transformar sua Visão em Arte?</h3>
+            <p>Entre em contato conosco e vamos criar juntos uma experiência visual única e inesquecível.</p>
+            <a href="#contato" class="btn btn-primary btn-cta hover-scale">Solicitar Orçamento</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOCALIZAÇÃO ============ -->
+    <section id="localizacao" class="section section--ivory section--clip">
+      <div class="container">
+        <div class="wrap">
+          <div class="section-header animate-fade-in">
+            <h2>Nossa Localização</h2>
+            <div class="section-divider"></div>
+            <p>Venha conhecer nosso ateliê em São Paulo e descobrir de perto todo o cuidado e arte que colocamos em cada criação.</p>
+          </div>
+
+          <div class="location-grid">
+            <div class="location-info animate-fade-in">
+              <h3>Informações de Contato</h3>
+
+              <div class="info-list">
+                <div class="info-item">
+                  <div class="info-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                  </div>
+                  <div class="info-body">
+                    <h4>Endereço</h4>
+                    <p>Av. Pref. Hirant Sanazar, 274 - 1º andar<br>São Paulo, SP</p>
+                  </div>
+                </div>
+
+                <div class="info-item">
+                  <div class="info-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  </div>
+                  <div class="info-body">
+                    <h4>Telefone</h4>
+                    <a href="tel:11950687951">(11) 9 5068-7951</a>
+                  </div>
+                </div>
+
+                <div class="info-item">
+                  <div class="info-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </div>
+                  <div class="info-body">
+                    <h4>E-mail</h4>
+                    <a href="mailto:contatosgpaper@gmail.com" class="break-all">contatosgpaper@gmail.com</a>
+                  </div>
+                </div>
+
+                <div class="info-item">
+                  <div class="info-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  </div>
+                  <div class="info-body">
+                    <h4>Atendimento</h4>
+                    <p>Segunda a Sexta: 9h às 18h<br>Sábado: 9h às 14h</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="social">
+                <h4>Siga-nos</h4>
+                <a href="https://instagram.com/estudiosantagana" target="_blank" rel="noopener noreferrer"><span>@estudiosantagana</span></a>
+              </div>
+            </div>
+
+            <div class="location-map animate-slide-in-right">
+              <div class="map-card">
+                <div class="map-frame">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.8067936!2d-46.7796723!3d-23.550336!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ceff8701b82019%3A0x6e428a923f33cc56!2sEstudio%20Santa%20Gana!5e0!3m2!1spt-BR!2sbr!4v1647891234567!5m2!1spt-BR!2sbr"
+                    allowfullscreen
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Localização do Estúdio Santa Gana"></iframe>
+                </div>
+                <div class="map-footer">
+                  <h4>Estúdio Santa Gana</h4>
+                  <a href="https://www.google.com/maps/place/Estudio+Santa+Gana/@-23.550336,-46.7796723,17z/data=!3m1!4b1!4m6!3m5!1s0x94ceff8701b82019:0x6e428a923f33cc56!8m2!3d-23.550336!4d-46.7770974!16s%2Fg%2F11j7pdcthh?entry=ttu&amp;g_ep=EgoyMDI1MDcwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn hover-scale">Ver no Maps</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section id="contato" class="contact">
+      <div class="container contact-container">
+        <div class="wrap">
+          <div class="contact-header animate-fade-in">
+            <h2>Entre em Contato</h2>
+            <div class="section-divider"></div>
+            <p>Vamos transformar suas ideias em arte cenográfica única. Entre em contato conosco e descubra como podemos criar algo especial para você.</p>
+          </div>
+
+          <div class="contact-grid">
+            <!-- Formulário -->
+            <div class="animate-fade-in">
+              <div class="card">
+                <h3>Solicite seu Orçamento</h3>
+
+                <form class="contact-form" id="contactForm">
+                  <div class="form-row">
+                    <div>
+                      <label for="name">Nome *</label>
+                      <input type="text" id="name" name="name" required placeholder="Seu nome completo">
+                    </div>
+                    <div>
+                      <label for="phone">Telefone</label>
+                      <input type="tel" id="phone" name="phone" placeholder="(11) 99999-9999">
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="email">E-mail *</label>
+                    <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                  </div>
+
+                  <div>
+                    <label for="subject">Tipo de Serviço</label>
+                    <select id="subject" name="subject">
+                      <option value="">Selecione um serviço</option>
+                      <option value="casamento">Casamento</option>
+                      <option value="festa-infantil">Festa Infantil</option>
+                      <option value="vitrine">Vitrine/Visual Merchandising</option>
+                      <option value="ativacao">Ativação de Marca</option>
+                      <option value="escultura">Escultura Artística</option>
+                      <option value="fotografia">Cenografia para Fotografia</option>
+                      <option value="outro">Outro</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label for="message">Mensagem *</label>
+                    <textarea id="message" name="message" required rows="5" placeholder="Conte-nos sobre seu projeto, data do evento, orçamento estimado e outras informações importantes..."></textarea>
+                  </div>
+
+                  <button type="submit" class="form-submit hover-scale">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>
+                    <span>Enviar Mensagem</span>
+                  </button>
+                </form>
+              </div>
+            </div>
+
+            <!-- Contato direto & horário -->
+            <div class="contact-side animate-slide-in-right">
+              <div class="card">
+                <h3>Contato Direto</h3>
+
+                <div class="quick-list">
+                  <a href="tel:11950687951" class="quick-item">
+                    <div class="quick-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <div>
+                      <p class="quick-title">Telefone</p>
+                      <p class="quick-text">(11) 9 5068-7951</p>
+                    </div>
+                  </a>
+
+                  <a href="mailto:contatosgpaper@gmail.com" class="quick-item">
+                    <div class="quick-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    </div>
+                    <div>
+                      <p class="quick-title">E-mail</p>
+                      <p class="quick-text">contatosgpaper@gmail.com</p>
+                    </div>
+                  </a>
+
+                  <a href="https://wa.me/5511950687951?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20do%20Est%C3%BAdio%20Santa%20Gana." target="_blank" rel="noopener noreferrer" class="quick-item quick-item--wa">
+                    <div class="quick-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+                    </div>
+                    <div>
+                      <p class="quick-title">WhatsApp</p>
+                      <p class="quick-text">Atendimento rápido</p>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <div class="hours-card">
+                <h3>Horário de Atendimento</h3>
+                <div class="hours-list">
+                  <p>Segunda a Sexta: 9h às 18h</p>
+                  <p>Sábado: 9h às 14h</p>
+                  <p>Domingo: Fechado</p>
+                </div>
+                <div class="hours-note">
+                  <p>"Respondemos todas as mensagens em até 24 horas. Para projetos urgentes, entre em contato via WhatsApp."</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <img src="images/logo.png" alt="Estúdio Santa Gana" width="820" height="247">
+            </div>
+            <p class="footer-desc">Ateliê de criação artística especializado em cenografia artesanal de alto padrão. Transformamos ideias em experiências visuais únicas e marcantes.</p>
+            <p class="footer-quote">"Cenografia poética feita à mão"</p>
+          </div>
+
+          <div>
+            <h3 class="footer-title">Links Rápidos</h3>
+            <ul class="footer-links">
+              <li><a href="#inicio" class="story-link">Início</a></li>
+              <li><a href="#sobre" class="story-link">Sobre</a></li>
+              <li><a href="#servicos" class="story-link">Serviços</a></li>
+              <li><a href="#localizacao" class="story-link">Localização</a></li>
+              <li><a href="#contato" class="story-link">Contato</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-title">Contato</h3>
+            <div class="footer-contact">
+              <div class="fc-item fc-item--start">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                <p>Av. Pref. Hirant Sanazar, 274<br>1º andar - São Paulo, SP</p>
+              </div>
+              <div class="fc-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <a href="tel:11950687951">(11) 9 5068-7951</a>
+              </div>
+              <div class="fc-item fc-item--start">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <a href="mailto:contatosgpaper@gmail.com" class="break-all">contatosgpaper@gmail.com</a>
+              </div>
+              <div class="fc-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                <a href="https://instagram.com/estudiosantagana" target="_blank" rel="noopener noreferrer">@estudiosantagana</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copy">&copy; <span id="year">2026</span> Estúdio Santa Gana. Todos os direitos reservados.</p>
+          <div class="footer-made">
+            <span>Feito com</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            <span>em São Paulo</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a href="https://wa.me/5511950687951?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20do%20Est%C3%BAdio%20Santa%20Gana." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Conversar no WhatsApp" title="Fale conosco no WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+  </a>
+
+  <!-- Toast -->
+  <div class="toast-viewport" id="toastViewport" aria-live="polite"></div>
+
+  <!-- Rodapé MonteSite - Atualização Automática -->
+  <div id="montesite-footer-badge"></div>
+  <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+
+  <script src="script.js?v=1"></script>
+</body>
 </html>

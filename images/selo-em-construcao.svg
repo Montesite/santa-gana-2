@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Selo verde escrito EM CONSTRUÇÃO">
+<defs>
+ <linearGradient id="rim" x1="0" y1="0" x2="0.15" y2="1"><stop stop-color="#76866a"/><stop offset=".22" stop-color="#34442d"/><stop offset=".52" stop-color="#526447"/><stop offset=".8" stop-color="#26351f"/><stop offset="1" stop-color="#718064"/></linearGradient>
+ <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#68775b"/><stop offset="1" stop-color="#3f5036"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#172016" flood-opacity=".35"/></filter>
+</defs>
+<g transform="rotate(-13 300 180)" filter="url(#shadow)">
+ <rect x="45" y="55" width="510" height="250" rx="47" fill="url(#rim)" stroke="#30402b" stroke-width="5"/>
+ <rect x="61" y="70" width="478" height="220" rx="36" fill="none" stroke="#a3b095" stroke-opacity=".55" stroke-width="4"/>
+ <rect x="78" y="85" width="444" height="190" rx="24" fill="url(#face)" stroke="#273722" stroke-width="6"/>
+ <rect x="92" y="99" width="416" height="162" rx="18" fill="none" stroke="#e8e3d5" stroke-width="5"/>
+ <text x="300" y="190" text-anchor="middle" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#eee8d9" textLength="387" lengthAdjust="spacingAndGlyphs">EM CONSTRUÇÃO</text>
+</g>
+</svg>

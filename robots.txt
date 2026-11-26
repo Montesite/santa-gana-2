@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://santagana.com.br/sitemap.xml
